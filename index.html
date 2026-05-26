@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atraskite Berlyną | Modernus Miestas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Ber<span>lynas</span></a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Pradžia</a></li>
+                    <li><a href="apie.html">Apie</a></li>
+                    <li><a href="lankytinos-vietos.html">Lankytinos vietos</a></li>
+                    <li><a href="istorija.html">Istorija</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero hero-home">
+        <div class="hero-content">
+            <h1>Berlynas – Vokietijos sostinė</h1>
+            <p>Miestas, kuriame gili istorija susitinka su moderniausia Europos urbanistine kultūra. Patirkite meną, architektūrą ir nesibaigiančią energiją.</p>
+            <a href="lankytinos-vietos.html" class="cta-button">Planuoti kelionę</a>
+        </div>
+    </section>
+
+    <section id="apie" class="about">
+        <div class="container">
+            <h2 class="section-title">Apie <span>Miestą</span></h2>
+            <p class="about-text">
+                Berlynas nėra tik Vokietijos sostinė. Tai gyvas, kvėpuojantis istorijos ir ateities muziejus. Nuo griuvusios sienos, simbolizuojančios vienybę, iki pasaulinio lygio techno klubų ir gatvės meno – čia kiekvienas rajonas pasakoja savo unikalią istoriją.
+            </p>
+            <a href="apie.html" class="cta-button" style="margin-top: 30px;">Sužinoti daugiau</a>
+        </div>
+    </section>
+
+    <section id="vietos" class="attractions">
+        <div class="container">
+            <h2 class="section-title">Ką <span>Pamatyti</span></h2>
+            <div class="grid-container">
+
+                <div class="card">
+                    <img src="berlynas.avif" alt="Brandenburgo vartai" class="card-img">
+                    <div class="card-content">
+                        <h3 class="card-title">Brandenburgo vartai</h3>
+                        <p class="card-desc">Berlyno simbolis ir vienas svarbiausių Vokietijos istorinių paminklų, menantis miesto padalijimą ir susivienijimą.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="berlynas.avif" alt="Televizijos bokštas" class="card-img">
+                    <div class="card-content">
+                        <h3 class="card-title">Televizijos bokštas (Fernsehturm)</h3>
+                        <p class="card-desc">Iškilęs Aleksandro aikštėje, tai aukščiausias pastatas Vokietijoje, siūlantis įspūdingą 360 laipsnių miesto panoramą.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="berlynas.avif" alt="Rytų pusės galerija" class="card-img">
+                    <div class="card-content">
+                        <h3 class="card-title">Rytų pusės galerija</h3>
+                        <p class="card-desc">Ilgiausias išlikęs Berlyno sienos ruožas, paverstas tarptautiniu atviru gatvės meno memorialu laisvei.</p>
+                    </div>
+                </div>
+
+            </div>
+            <a href="lankytinos-vietos.html" class="cta-button" style="margin-top: 50px;">Visos lankytinos vietos</a>
+        </div>
+    </section>
+
+    <section class="about" style="background-color: var(--secondary-dark);">
+        <div class="container" style="text-align: center;">
+            <h2 class="section-title">Istorijos <span>Kelias</span></h2>
+            <p class="about-text">
+                Nuo Prūsijos sostinės iki Berlyno sienos griūties — miesto istorija atspindi visą Vokietijos ir Europos XX amžių.
+            </p>
+            <a href="istorija.html" class="cta-button" style="margin-top: 30px;">Skaityti istoriją</a>
+        </div>
+    </section>
+
+    <footer id="naujienos">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Berlynas</h3>
+                    <p>Oficialus miesto turizmo gidas. Atraskite, patirkite ir įsimylėkite Vokietijos sostinę.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Nuorodos</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Pradžia</a></li>
+                        <li><a href="apie.html">Apie</a></li>
+                        <li><a href="lankytinos-vietos.html">Lankytinos vietos</a></li>
+                        <li><a href="istorija.html">Istorija</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Nepraleiskite Naujienų</h3>
+                    <p>Užsiprenumeruokite mūsų naujienlaiškį ir gaukite geriausius kelionių patarimus.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Jūsų el. paštas" required>
+                        <button type="submit">Prenumeruoti</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Atrask Berlyną. Visos teisės saugomos.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
